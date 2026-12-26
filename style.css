@@ -1,0 +1,15 @@
+/*
+Theme Name: Olvane Studio
+Theme URI: https://krztask.in
+Author: Olvane Studio Assessment
+Description: Custom, lightweight classic WordPress theme built for Olvane Studio — an interior design studio one-page showcase with CPT-powered Projects, AJAX category filtering, accessible Services accordion, and a hand-coded enquiry form stored in wp-admin.
+Version: 1.0.0
+Requires at least: 6.4
+Requires PHP: 8.1
+Text Domain: olvane-studio
+*/
+
+/* Styles are modularized and enqueued via functions.php:
+ * - assets/css/tokens.css  (Colors, typography, spacing, easing & timing tokens)
+ * - assets/css/main.css    (Layout, components, creative animations, states)
+ */
